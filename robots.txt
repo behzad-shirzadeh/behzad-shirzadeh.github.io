@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://behzad-shirzadeh.github.io/sitemap.xml
